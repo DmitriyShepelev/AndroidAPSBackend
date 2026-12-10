@@ -247,4 +247,4 @@ AndroidAPSBackend/
 
 ## License
 
-This project is part of the AndroidAPS ecosystem. See the repository for license details.
+This project is part of the AndroidAPS ecosystem. Licensed under the MIT License (see LICENSE).
